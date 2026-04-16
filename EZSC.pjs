@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{24B6FA0B-0143-461A-9758-AEB9E9A9428B}" version="15.0" key="{CB40AAC7-59FC-4CC9-8CC7-04C5A6A51462}">
+	<children>
+		<child name="EZSC" key="{9C0F83BC-8769-41E2-8305-8E3C916B6BCA}" path="EZSC\EZSC.mds" />
+	</children>
+	<testItems key="{D0071E7D-6CCF-4EAF-B7D3-FAEBF3243626}">
+		<children>
+			<testItem key="{9C0F83BC-8769-41E2-8305-8E3C916B6BCA}" enabled="True" timeout="0" stopOnError="True" description="" />
+		</children>
+	</testItems>
+	<variables key="{4E3C90B4-3D0F-45CE-9921-335D6B1647D4}" />
+	<analysis key="{0573F44F-F516-4261-803B-AB7556FCD5B5}" />
+	<scc key="{C900492B-D218-429C-9AA0-264B7D78CA88}" name="Git Plugin">
+		<data />
+	</scc>
+</Root>

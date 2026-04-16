@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root Signature="{5DCBAC3B-D39C-497C-9BE8-744CBADD37AA}" NameMappingVersion="7" SaveImages="0">
+	<Storages Current="0">
+		<Child Name="Default Configuration" />
+	</Storages>
+	<Nodes Name="NameMapping" Key="{BE401E45-B2D6-4FBA-931A-C2117D5C51AD}">
+		<Children>
+			<Child Name="Sys" Key="{919DFEA9-258D-4EE7-87FC-593C12181213}">
+				<TypeInfo Item0="{6D749F42-07BA-4D92-83C8-C5B1953D787B}" />
+				<Properties>
+					<Property Name="Name">
+						<Value Value="Sys" />
+					</Property>
+				</Properties>
+				<Children>
+					<Child Name="browser" Key="{45F19AE8-D250-415C-B7DE-272F8F4B5504}">
+						<TypeInfo Item0="{92B12704-E186-4251-AAC3-294AEF7FF2A6}" />
+						<Properties>
+							<Property Name="ObjectType">
+								<Value Value="Browser" />
+							</Property>
+						</Properties>
+						<Children>
+							<Child Name="pageDelay" Key="{6C59A3AC-9727-4143-8DC7-326F9235B30F}">
+								<Image FileName="781471167" Left="11" Top="130" Right="2564" Bottom="1942" />
+								<TypeInfo Item0="{D7925E28-0C3B-410A-91AB-6C5F08BA939B}" />
+								<Properties>
+									<Property Name="ObjectType">
+										<Value Value="Page" />
+									</Property>
+									<Property Name="URL">
+										<Value Value="https://httpbin.org/delay/*" />
+									</Property>
+								</Properties>
+								<Children>
+									<Child Name="textnode" Key="{0BBBABE8-7E72-40BC-A5FD-4DD9AAFE86AA}">
+										<Image FileName="781471167" Left="11" Top="150" Right="2564" Bottom="755" />
+										<TypeInfo Item0="{5509316D-7FB9-4AE9-BDED-99B7AACE22CE}" />
+										<Selectors>
+											<Selector>
+												<Value Value="pre[contains(text(), &apos;&quot;args&quot;: {},&apos;)]" />
+											</Selector>
+											<Selector>
+												<Value Value="pre" />
+											</Selector>
+										</Selectors>
+									</Child>
+								</Children>
+							</Child>
+							<Child Name="BrowserWindow" Key="{DA0188B5-8EDC-465A-B611-57934E52393F}">
+								<Image FileName="1026616498" Left="0" Top="0" Right="2575" Bottom="1953" />
+								<Properties>
+									<Property Name="ObjectType">
+										<Value Value="BrowserWindow" />
+									</Property>
+									<Property Name="ObjectIdentifier">
+										<Value Value="0" Type="0" />
+									</Property>
+								</Properties>
+							</Child>
+						</Children>
+					</Child>
+				</Children>
+			</Child>
+		</Children>
+	</Nodes>
+	<LogicalNodes Name="Aliases" Owner="{BE401E45-B2D6-4FBA-931A-C2117D5C51AD}">
+		<Child Name="browser" Owner="{45F19AE8-D250-415C-B7DE-272F8F4B5504}">
+			<Child Name="pageDelay" Owner="{6C59A3AC-9727-4143-8DC7-326F9235B30F}">
+				<Child Name="textnode" Owner="{0BBBABE8-7E72-40BC-A5FD-4DD9AAFE86AA}" />
+			</Child>
+			<Child Name="BrowserWindow" Owner="{DA0188B5-8EDC-465A-B611-57934E52393F}" />
+		</Child>
+	</LogicalNodes>
+</Root>
